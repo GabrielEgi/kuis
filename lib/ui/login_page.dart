@@ -58,14 +58,7 @@ class _LoginPageState extends State<LoginPage> {
               crossAxisAlignment: CrossAxisAlignment.start,
               mainAxisAlignment: MainAxisAlignment.start,
               children: [
-                Container(
-                margin: const EdgeInsets.only(left: 5),
-                child: Image.asset( 
-                  'assets/images/upn.png', 
-                  height: 80,
-                  width: 80,
-                ),
-                ),
+                
                 SizedBox(height: 20),
               
                 RichText(

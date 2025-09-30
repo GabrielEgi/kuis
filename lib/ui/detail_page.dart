@@ -1,11 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:kuis/models/game_model.dart';
 import 'package:kuis/data/game_model_data.dart';
-import 'home_page.dart';
 
 class DetailPage extends StatefulWidget {
   // final GameModel game;
-  final int index;  
+  final int index;
   const DetailPage({super.key, required this.index});
 
   @override
@@ -19,20 +17,76 @@ class _DetailPageState extends State<DetailPage> {
       appBar: AppBar(title: Text("Detail Page")),
       body: Column(
         children: [
-         Flexible(
-                      child: Text(
-                        gameList[widget.index].gameName,
-                        style: TextStyle(
-                          fontSize: 12,
-                          color: Colors.blue,
-                          fontWeight: FontWeight.bold,
-                        ),
-                        textAlign: TextAlign.center,
-                      ),
-                    ),
-    ]
-    ),
-    
+          Container(
+            height: 400,
+            child: Container(
+              margin: EdgeInsets.symmetric(horizontal: 8),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(12),
+                image: DecorationImage(
+                  image: NetworkImage(gameList[widget.index].gameImg),
+                  fit: BoxFit.fitWidth,
+                ),
+              ),
+            ),
+          ),
+          Flexible(
+            child: Text(
+              gameList[widget.index].gameName,
+              style: TextStyle(
+                fontSize: 12,
+                color: Colors.black,
+                fontWeight: FontWeight.bold,
+              ),
+              textAlign: TextAlign.center,
+            ),
+          ),
+          Flexible(
+            child: Text(
+              gameList[widget.index].gamePublishDate,
+              style: TextStyle(
+                fontSize: 12,
+                color: Colors.blue,
+                fontWeight: FontWeight.bold,
+              ),
+              textAlign: TextAlign.center,
+            ),
+          ),
+          Flexible(
+            child: Text(
+              gameList[widget.index].gamePublisher,
+              style: TextStyle(
+                fontSize: 12,
+                color: Colors.blue,
+                fontWeight: FontWeight.bold,
+              ),
+              textAlign: TextAlign.center,
+            ),
+          ),
+          Flexible(
+            child: Text(
+              gameList[widget.index].totalLike.toString(),
+              style: TextStyle(
+                fontSize: 12,
+                color: Colors.blue,
+                fontWeight: FontWeight.bold,
+              ),
+              textAlign: TextAlign.center,
+            ),
+          ),
+          Flexible(
+            child: Text(
+              gameList[widget.index].gameDesc,
+              style: TextStyle(
+                fontSize: 12,
+                color: Colors.blue,
+                fontWeight: FontWeight.bold,
+              ),
+              textAlign: TextAlign.center,
+            ),
+          ),
+        ],
+      ),
     );
-}
+  }
 }

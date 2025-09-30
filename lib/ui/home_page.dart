@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import 'package:kuis/data/game_model_data.dart';
 import 'detail_page.dart';
 
@@ -78,7 +79,17 @@ class Homepage extends StatelessWidget {
                 padding: const EdgeInsets.all(8.0),
                 child: Column(
                   children: [
-                    
+                    Flexible(
+                    child:Container(
+                    margin: EdgeInsets.symmetric(horizontal: 10),
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(12),
+                    image: DecorationImage(
+                    image: NetworkImage(gameList[index].gameImg),
+                    ),
+                    ),
+                    )
+                    ),
                     Flexible(
                       child: Text(
                         gameList[index].gameName,
@@ -95,6 +106,29 @@ class Homepage extends StatelessWidget {
                     Flexible(
                       child: Text(
                         gameList[index].gamePublisher,
+                        style: TextStyle(
+                          fontSize: 12,
+                          color: Colors.blue,
+                          fontWeight: FontWeight.bold,
+                        ),
+                        textAlign: TextAlign.center,
+                      ),
+                    ),
+                    Flexible(
+                      child: Text(
+                        gameList[index].gamePublishDate,
+                        style: TextStyle(
+                          fontSize: 12,
+                          color: Colors.blue,
+                          fontWeight: FontWeight.bold,
+                        ),
+                        textAlign: TextAlign.center,
+                      ),
+                    ),
+                       Flexible(
+                      child: 
+                      Text(
+                        gameList[index].totalLike.toString(),
                         style: TextStyle(
                           fontSize: 12,
                           color: Colors.blue,
