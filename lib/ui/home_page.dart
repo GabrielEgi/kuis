@@ -137,6 +137,18 @@ class Homepage extends StatelessWidget {
                         textAlign: TextAlign.center,
                       ),
                     ),
+                     Flexible(
+                      child: 
+                      Text(
+                        gameList[index].gameDesc,
+                        style: TextStyle(
+                          fontSize: 12,
+                          color: Colors.blue,
+                          fontWeight: FontWeight.bold,
+                        ),
+                        textAlign: TextAlign.center,
+                      ),
+                    ),
                   ],
                 ),
               ),

@@ -34,13 +34,15 @@ class _DetailPageState extends State<DetailPage> {
             child: Text(
               gameList[widget.index].gameName,
               style: TextStyle(
-                fontSize: 12,
+                fontSize: 20,
                 color: Colors.black,
                 fontWeight: FontWeight.bold,
               ),
               textAlign: TextAlign.center,
             ),
+            
           ),
+          
           Flexible(
             child: Text(
               gameList[widget.index].gamePublishDate,
@@ -74,12 +76,19 @@ class _DetailPageState extends State<DetailPage> {
               textAlign: TextAlign.center,
             ),
           ),
+          Text(
+                    'Deskripsi',
+                          style: const TextStyle(
+                            fontWeight: FontWeight.bold,
+                            fontSize: 16,
+                          ),
+                        ),
           Flexible(
             child: Text(
               gameList[widget.index].gameDesc,
               style: TextStyle(
                 fontSize: 12,
-                color: Colors.blue,
+                color: Colors.black,
                 fontWeight: FontWeight.bold,
               ),
               textAlign: TextAlign.center,
